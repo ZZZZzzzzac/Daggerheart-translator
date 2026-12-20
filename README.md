@@ -79,4 +79,4 @@ git clone https://github.com/ZZZZzzzzac/Daggerheart-translator.git
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
